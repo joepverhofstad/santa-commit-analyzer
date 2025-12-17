@@ -1,0 +1,40 @@
+body {
+  background: #0f172a;
+  font-family: system-ui, sans-serif;
+  color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: #020617;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0,0,0,.4);
+}
+
+button {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #15803d;
+}
+
+.hidden {
+  display: none;
+}
+
+h2 {
+  margin-top: 1rem;
+}
